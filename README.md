@@ -39,12 +39,12 @@ Accounts payable clerks at a city council manually review incoming supplier invo
 ## How I checked it works :
 So , I have took sample invoices from google in which one was correct , one was blurry , and one of the sample made mathematical mistake in total amount and i also checked for duplicates . In this way I verified and checked hoe is it working . 
 
-##How I used AI tools : 
+## How I used AI tools : 
 AI inside the app:** I used Google Gemini only to read the uploaded invoices and pull out the text and numbers. For the actual checking (math, dates, duplicates, and blurry scans), I used normal Python rules so the app never guesses or makes mistakes on approvals.
 AI while building:** I used AI to help write the starter code faster, think through edge cases (like defaulting red-flag overrides to **No** for safety), and fix setup and deployment issues on GitHub and Streamlit Cloud.
 What I checked myself:** I made the final design choices, tested every rule on real sample invoices, checked the live link in an Incognito window to make sure anyone can open it, and kept my API key safe using `.gitignore` and Streamlit Secrets.
 
-##What I'd do next with more time :
+## What I'd do next with more time :
 Adding an email alert when a fake or mismatched invoice is found.
 letting users upload multiple invoices at once instead of one by one .
 Automatically saving verified invoices to a database or google sheets.
