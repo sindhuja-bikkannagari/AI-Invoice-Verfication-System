@@ -1,0 +1,25 @@
+[
+  {
+    "vendor_name": "Metro Office Supplies Ltd.",
+    "invoice_number": "INV-2026-101",
+    "invoice_date": "2026-12-20",
+    "due_date": "2027-01-19",
+    "subtotal": 800.0,
+    "tax": 80.0,
+    "grand_total": 880.0,
+    "status_before_approval": "GREEN",
+    "approved_at": "2026-12-31T17:44:17"
+  },
+  {
+    "vendor_name": "City Road Maintenance Co.",
+    "invoice_number": "INV-2026-205",
+    "invoice_date": "2026-12-22",
+    "due_date": "2027-01-20",
+    "subtotal": 1200.0,
+    "tax": 120.0,
+    "grand_total": 1320.0,
+    "status_before_approval": "RED (OVERRIDDEN)",
+    "override_reason": "mistake have been  cleared",
+    "approved_at": "2026-12-31T17:45:39"
+  }
+]
