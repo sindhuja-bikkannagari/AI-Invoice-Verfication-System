@@ -30,12 +30,42 @@ To solve the problem of wrong entries, math mismatches , and blurry invoices , w
   * **Sequential Batch Workflow & Summary:** Use **Next Invoice** to reset cleanly, approve into `invoices_db.json`, and click **Finish Batch & View Summary** to review totals and held invoices.
 
 ### Run Locally
-1. Clone the repository and create a virtual environment:
+1.1. **Clone the repository and open the folder:**
    ```bash
    git clone https://github.com/sindhuja-bikkannagari/AI-Invoice-Verification-System.git
    cd AI-Invoice-Verification-System
+   ```
+
+2. **Create and activate a virtual environment:**
+   ```bash
    python -m venv venv
-   .\venv\Scripts\Activate.ps1
+   ```
+   * **Windows (PowerShell):**
+     ```powershell
+     .\venv\Scripts\Activate.ps1
+     ```
+     *(If PowerShell blocks this, run `Set-ExecutionPolicy -ExecutionPolicy RemoteSigned -Scope CurrentUser` once, then try activating again.)*
+   * **Mac / Linux:**
+     ```bash
+     source venv/bin/activate
+     ```
+
+3. **Install the required packages:**
+   ```bash
+   pip install -r requirements.txt
+   ```
+
+4. **Add your Gemini API key:**
+   Create a folder named `.streamlit` inside the project folder, then create a file inside it named `secrets.toml` with this line:
+   ```toml
+   GEMINI_API_KEY = "your_api_key_here"
+   ```
+
+5. **Run the app:**
+   ```bash
+   streamlit run app.py
+   ```
+   The app will open automatically in your browser.
 
 ## How I checked it works :
 So , I have took sample invoices from google in which one was correct , one was blurry , and one of the sample made mathematical mistake in total amount and i also checked for duplicates . In this way I verified and checked hoe is it working . 
