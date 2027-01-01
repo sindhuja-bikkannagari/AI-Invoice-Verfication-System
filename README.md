@@ -30,7 +30,7 @@ To solve the problem of wrong entries, math mismatches , and blurry invoices , w
   * **Sequential Batch Workflow & Summary:** Use **Next Invoice** to reset cleanly, approve into `invoices_db.json`, and click **Finish Batch & View Summary** to review totals and held invoices.
 
 ### Run Locally
-1.1. **Clone the repository and open the folder:**
+1. **Clone the repository and open the folder:**
    ```bash
    git clone https://github.com/sindhuja-bikkannagari/AI-Invoice-Verification-System.git
    cd AI-Invoice-Verification-System
